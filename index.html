@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nicole Ramírez | Portafolio creativo</title>
+<meta name="description" content="Diseño gráfico, fotografía, dirección de arte y edición de video. Portafolio de Nicole Ramírez, Lima.">
+<meta name="theme-color" content="#15120F">
+<meta property="og:title" content="Nicole Ramírez | Portafolio creativo">
+<meta property="og:description" content="Diseño gráfico, fotografía, dirección de arte y edición de video.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/gemelas-duo-960.webp">
+<link rel="icon" href="assets/marca/favicon.png" type="image/png">
+<link rel="preload" href="assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/estilos.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<a class="saltar-contenido" href="#presentacion">Ir al contenido</a>
+
+<div class="intro" id="intro" hidden>
+  <div class="intro-nombre"></div>
+  <div class="intro-zebra">
+    <p class="intro-rotulo a">Nicole Ramírez</p>
+    <p class="intro-titulo" aria-hidden="true"><span class="l1"></span><span class="l2"></span></p>
+    <p class="intro-rotulo b">@nicole.juliettee</p>
+  </div>
+  <canvas class="intro-tinta" aria-hidden="true"></canvas>
+  <button class="intro-saltar" type="button">Saltar</button>
+</div>
+
+<header class="cabecera" id="cabecera">
+  <a class="marca" href="#inicio" aria-label="Nicole Juliette, ir al inicio"><span></span></a>
+  <nav class="nav" aria-label="Principal">
+    <a href="#creativos">Proyectos</a>
+    <a href="#diseno">Diseño</a>
+    <a href="#video">Video</a>
+    <a href="#fotografia">Fotografía</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <button class="abrir-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+</header>
+<dialog class="menu" id="menu" aria-label="Menú">
+  <button class="cerrar" type="button">Cerrar</button>
+  <nav>
+    <a href="#creativos">Proyectos</a>
+    <a href="#diseno">Diseño</a>
+    <a href="#video">Video</a>
+    <a href="#fotografia">Fotografía</a>
+    <a href="#destacados">Destacados</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</dialog>
+
+<main>
+  <section class="hero" id="inicio" data-tono="oscuro">
+    <div class="helice" id="helice" aria-hidden="true"></div>
+    <h1 class="frase" id="frase">
+      <span class="frase-inicio" data-texto="hero.inicio"></span>
+      <span class="palabras">
+        <span class="pal distintas" data-activa><i>distintas,</i></span>
+        <span class="pal autenticas"><i>auténticas,</i></span>
+        <span class="pal intencion"><i>con intención.</i></span>
+      </span>
+    </h1>
+    <button class="pausa" id="pausa" type="button" aria-pressed="false">Pausar movimiento</button>
+  </section>
+
+  <section class="presentacion" id="presentacion" data-tono="claro">
+    <figure class="pres-foto"><div data-img="nicole-noche" data-alt="Nicole Ramírez de noche en una calle arbolada, mira a cámara por encima del hombro" data-sizes="(max-width:760px) 92vw, 42vw"></div></figure>
+    <span class="pres-nombre" aria-hidden="true"></span>
+    <div class="pres-texto">
+      <h2 data-texto="presentacion.titular"></h2>
+      <div id="pres-parrafos"></div>
+    </div>
+  </section>
+
+  <section class="indice" id="indice" data-tono="claro">
+    <div class="indice-cab">
+      <h2>Índice</h2>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar proyectos por etiqueta"></div>
+    </div>
+    <ul class="lista" id="lista"></ul>
+    <p class="lista-estado" id="lista-estado" role="status"></p>
+    <div class="vista" id="vista" aria-hidden="true"></div>
+  </section>
+
+  <section class="creativos" id="creativos" aria-label="Proyectos creativos">
+    <article class="gemelas" data-tono="oscuro">
+      <div class="gem-portada">
+        <div data-img="gemelas-duo" data-alt="Las gemelas Baquíjano en un salón antiguo, una de blanco y otra de negro" data-sizes="100vw"></div>
+        <h2><span class="cap">G</span>emelas <span class="cap">B</span>aquíjano</h2>
+      </div>
+      <div class="gem-cuerpo">
+        <div class="dualidad" id="dualidad">
+          <div data-img="gemelas-catalina" data-alt="Catalina, de blanco" data-sizes="(max-width:760px) 92vw, 40vw"></div>
+          <div class="dual-negro" data-img="gemelas-cassandra" data-alt="Cassandra, de negro" data-sizes="(max-width:760px) 92vw, 40vw"></div>
+          <span class="dual-linea" aria-hidden="true"></span>
+          <label><span class="oculto">Pasar de Catalina a Cassandra</span><input type="range" min="0" max="100" value="50"></label>
+          <p class="dual-nombres" aria-hidden="true"><span>Catalina</span><span>Cassandra</span></p>
+        </div>
+        <div class="gem-texto" data-ficha="gemelas-baquijano"></div>
+        <div class="gem-video" data-video="gemelas"></div>
+        <div class="gem-det a" data-pieza="gemelas-baquijano:gemelas-marca-blanca"></div>
+        <div class="gem-det b" data-pieza="gemelas-baquijano:gemelas-marca-negra"></div>
+        <div class="gem-det c" data-pieza="gemelas-baquijano:gemelas-ritual"></div>
+      </div>
+    </article>
+
+    <article class="nocorras" data-tono="oscuro">
+      <h2>No corras<br>contra ti</h2>
+      <div class="nc-print" data-pieza="no-corras-contra-ti:nocorras-print"></div>
+      <div class="nc-lado">
+        <div data-video="nocorras"></div>
+        <div data-ficha="no-corras-contra-ti"></div>
+      </div>
+    </article>
+
+    <article class="arena" data-tono="oscuro">
+      <div class="arena-img" data-pieza="la-arena-maldita:arena-portada"></div>
+      <div class="arena-texto" data-ficha="la-arena-maldita" data-titulo></div>
+    </article>
+  </section>
+
+  <section class="diseno" id="diseno">
+    <div class="musa" data-tono="claro">
+      <h2 class="gran-titulo">Diseño visual</h2>
+      <div class="musa-a" data-pieza="mala-musa:malamusa-florida"></div>
+      <div class="musa-b" data-pieza="mala-musa:malamusa-temporada"></div>
+      <div class="musa-c" data-pieza="mala-musa:malamusa-popup"></div>
+      <div class="musa-texto" data-ficha="mala-musa" data-titulo></div>
+    </div>
+
+    <div class="tease" data-tono="claro">
+      <div class="tease-a" data-pieza="tease:tease-lima"></div>
+      <div class="tease-b" data-pieza="tease:tease-equilibrio"></div>
+      <div class="tease-c" data-pieza="tease:tease-piernas"></div>
+      <div class="tease-texto" data-ficha="tease" data-titulo></div>
+    </div>
+
+    <div class="dirty" data-tono="claro">
+      <div class="dirty-foto" data-pieza="dirty-brand:dirty-foto-trio"></div>
+      <div class="dirty-a" data-pieza="dirty-brand:dirty-coleccion"></div>
+      <div class="dirty-b" data-pieza="dirty-brand:dirty-departament"></div>
+      <div class="dirty-texto" data-ficha="dirty-brand" data-titulo></div>
+    </div>
+
+    <div class="vanna" data-tono="oscuro">
+      <div class="vanna-texto" data-ficha="vanna-y-vida" data-titulo></div>
+      <div class="vanna-a" data-pieza="vanna-y-vida:vanna-sistema"></div>
+      <div class="vanna-b" data-pieza="vanna-y-vida:vanna-tip-0"></div>
+      <div class="vanna-c" data-pieza="vanna-y-vida:vanna-tip-1"></div>
+      <div class="vanna-d" data-pieza="vanna-y-vida:vanna-tip-4"></div>
+    </div>
+
+    <div class="incurable" data-tono="claro">
+      <div class="inc-a" data-pieza="incurable:incurable"></div>
+      <div class="inc-texto" data-ficha="incurable" data-titulo></div>
+    </div>
+
+    <div class="iquitos" data-tono="claro">
+      <div class="iq-texto" data-ficha="iquitos" data-titulo></div>
+      <div class="folleto" id="folleto"></div>
+    </div>
+
+    <div class="social" id="social" data-tono="claro">
+      <h2>Social media y publicidad digital</h2>
+      <div class="social-tabs" role="tablist" aria-label="Marcas" id="social-tabs"></div>
+      <div class="social-panel" role="tabpanel" id="social-panel" tabindex="0"></div>
+    </div>
+  </section>
+
+  <section class="video" id="video" data-tono="oscuro">
+    <div class="video-cab">
+      <h2>Video</h2>
+      <div class="flechas"><button type="button" data-mover="-1" aria-label="Videos anteriores">←</button><button type="button" data-mover="1" aria-label="Videos siguientes">→</button></div>
+    </div>
+    <div class="tira" id="tira" tabindex="0" aria-label="Videos, desliza en horizontal"></div>
+  </section>
+
+  <section class="fotografia" id="fotografia">
+    <div class="peruanos" data-tono="claro">
+      <h2 class="gran-titulo">Fotografía</h2>
+      <div class="peru-g" data-pieza="peruanos-que-sostienen:peru-globos"></div>
+      <div class="peru-texto"><h3>Peruanos que sostienen</h3><div data-ficha="peruanos-que-sostienen"></div></div>
+      <div class="peru-tira" id="peru-tira"></div>
+    </div>
+    <div class="series" id="series" data-tono="oscuro">
+      <div class="series-nombres" role="tablist" aria-label="Series fotográficas" id="series-tabs"></div>
+      <div class="serie" id="serie" role="tabpanel" tabindex="0">
+        <div class="serie-fotos" id="serie-fotos"></div>
+        <div class="serie-pie"><p id="serie-texto"></p>
+          <div class="flechas"><button type="button" data-foto="-1" aria-label="Foto anterior">←</button><span id="serie-cuenta"></span><button type="button" data-foto="1" aria-label="Foto siguiente">→</button></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hago" id="hago" data-tono="claro">
+    <h2><span class="sube">Lo que hago</span><span class="idea">De la idea</span> <span class="alpost">al post</span></h2>
+    <p class="competencias" id="competencias"></p>
+    <p class="programas" id="programas"></p>
+  </section>
+
+  <section class="destacados" id="destacados" data-tono="oscuro">
+    <h2>Proyectos destacados</h2>
+    <div class="molino" id="molino" aria-hidden="true"><div class="eje"></div></div>
+    <ul class="molino-lista" id="molino-lista"></ul>
+  </section>
+
+  <section class="contacto" id="contacto" data-tono="claro">
+    <h2>Hagamos algo <span>juntos</span></h2>
+    <figure><div data-img="nicole-calle" data-alt="Nicole Ramírez apoyada en una columna, en una calle de noche" data-sizes="(max-width:760px) 92vw, 36vw"></div></figure>
+    <div class="contacto-datos">
+      <p data-texto="cierre"></p>
+      <ul id="contacto-lista"></ul>
+    </div>
+    <footer><span>Nicole Ramírez, Lima</span><button type="button" id="repetir">Ver la intro otra vez</button><a href="#inicio">Volver arriba</a></footer>
+  </section>
+</main>
+
+<dialog class="visor" id="visor" aria-labelledby="visor-titulo"></dialog>
+<dialog class="lupa" id="lupa" aria-label="Imagen ampliada"></dialog>
+
+<noscript><p class="sinjs">Esta página necesita JavaScript para mostrar los proyectos. Escríbeme a nicole.juliettee@gmail.com o al +51 967 773 201.</p></noscript>
+
+<script src="data/tema.js"></script>
+<script src="data/contenido.js"></script>
+<script src="data/proyectos.js"></script>
+<script src="data/medios.js"></script>
+<script src="data/trazo-nombre.js"></script>
+<script src="js/base.js"></script>
+<script src="js/video.js"></script>
+<script src="js/visor.js"></script>
+<script src="js/secciones.js"></script>
+<script src="js/inicio.js"></script>
+<script src="js/destacados.js"></script>
+</body>
+</html>
