@@ -173,7 +173,7 @@ window.PROYECTOS = [
     piezas: [{ img: "medison-abdominal", alt: "Flyer Ecografía abdominal" }, { img: "medison-padres", alt: "Flyer Chequea a mamá y papá" }]
   },
 
-  /* ---------- Fotografía ---------- */
+  /* ---------- Solo para el panel de Proyectos destacados; ya no tiene sección ---------- */
   {
     id: "peruanos-que-sostienen", nombre: "Peruanos que sostienen", disciplina: "foto", tipo: null, anio: null,
     bajada: "Serie fotográfica documental.",
@@ -181,43 +181,8 @@ window.PROYECTOS = [
     participacion: "Fotografía",
     fondo: "#F7F2E8", tinta: "#15120F", portada: "peru-globos",
     piezas: [
-      { img: "peru-globos", alt: "Vendedor sostiene una nube enorme de globos en la calle" },
-      { img: "peru-helados", alt: "Heladero de amarillo con su carrito frente al mar" },
-      { img: "peru-peces", alt: "Vendedor junto a una pared de bolsas con peces" },
-      { img: "peru-vendedora", alt: "Vendedora sentada entre canastas, con el rostro cubierto por la gorra" },
-      { img: "peru-pescado", alt: "Puesto de pescado en el mercado" },
-      { img: "peru-carrito", alt: "Vendedor de rojo empuja su carrito junto a un muro" },
-      { img: "peru-cenital", alt: "Vendedores de comida vistos desde arriba" },
-      { img: "peru-sombrilla", alt: "Heladero pasa junto a una sombrilla en la playa" }
+      { img: "peru-globos", alt: "Vendedor sostiene una nube enorme de globos en la calle" }
     ]
-  },
-  {
-    id: "dirty-foto", nombre: "Dirty Brand, sesión", disciplina: "foto", serie: true, tipo: null, anio: null,
-    concepto: "Fotografía de marca, entre grafitis y malecón.", participacion: "Fotografía",
-    fondo: "#E4E1DC", tinta: "#15120F", portada: "dirty-foto-chicos",
-    piezas: [
-      { img: "dirty-foto-agachadas", alt: "Dos modelos agachadas junto a un muro con grafitis" }, { img: "dirty-foto-chicos", alt: "Tres modelos con lentes oscuros en encuadre inclinado" },
-      { img: "dirty-foto-atardecer", alt: "Dos modelos al atardecer" }, { img: "dirty-foto-espalda", alt: "Dos modelos, una muestra el estampado de la espalda" },
-      { img: "dirty-foto-egypt", alt: "Modelo con polo blanco Dirty Egypt" }, { img: "dirty-foto-grupo", alt: "Tres modelos en cuclillas vistas desde arriba" }, { img: "dirty-foto-trio", alt: "Tres modelos con polos Dirty frente al mar" }
-    ]
-  },
-  {
-    id: "flash", nombre: null, disciplina: "foto", serie: true, tipo: null, anio: null,
-    concepto: null, participacion: "Fotografía",
-    fondo: "#2A1B33", tinta: "#F6E7F2", portada: "flash-1",
-    piezas: [{ img: "flash-1", alt: "Retrato con flash, top morado y brazo en alto" }, { img: "flash-2", alt: "Retrato con flash, mirada a cámara" }, { img: "neon-duo", alt: "Dos amigas abrazadas bajo luz rosada y verde" }, { img: "neon-sola", alt: "Retrato sentada en una cama bajo luz rosada y verde" }]
-  },
-  {
-    id: "piel", nombre: null, disciplina: "foto", serie: true, tipo: null, anio: null,
-    concepto: null, participacion: "Fotografía",
-    fondo: "#101010", tinta: "#F4F4F2", portada: "piel-clavicula",
-    piezas: [{ img: "piel-clavicula", alt: "Clavículas en blanco y negro" }, { img: "piel-mano", alt: "Dedos sobre la piel, en penumbra" }, { img: "piel-espalda", alt: "Espalda en blanco y negro" }, { img: "piel-rostro", alt: "Retrato cercano de un hombre mayor con gorro" }]
-  },
-  {
-    id: "verano", nombre: null, disciplina: "foto", serie: true, tipo: null, anio: null,
-    concepto: null, participacion: "Fotografía",
-    fondo: "#1F8C93", tinta: "#FFF6E4", portada: "verano-mano",
-    piezas: [{ img: "verano-mano", alt: "Chico extiende la mano hacia la cámara en la playa" }, { img: "verano-malecon", alt: "Amigos caminan por un malecón junto al mar" }, { img: "verano-sillas", alt: "Grupo en sillas de playa bajo una sombrilla" }, { img: "verano-amigos", alt: "Amigos sonríen a cámara en la playa" }, { img: "verano-sol", alt: "Chica sentada en la arena bajo el sol" }, { img: "verano-sombrillas", alt: "Playa llena de sombrillas junto al acantilado" }]
   }
 ];
 

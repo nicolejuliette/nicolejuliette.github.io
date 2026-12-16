@@ -30,7 +30,6 @@
       W.baraja(m))));
 
   /* Series y flyers: primero el texto, después las piezas */
-  $$("[data-sala]").forEach(c => { const p = proyecto(c.dataset.sala), t = el("div", { class: "sala-texto" }); ficha(t, p); c.style.cssText = `--fondo:${p.fondo};--tinta:${p.tinta}`; if (t.children.length) c.prepend(t); });
   $$("[data-flyers]").forEach(c => {
     const p = proyecto(c.dataset.flyers), t = el("div", { class: "flyers-texto" }); ficha(t, p); c.style.cssText = `--fondo:${p.fondo};--tinta:${p.tinta}`;
     c.append(t, ...imagenes(p.id).map(x => el("div", { class: "pieza" }, boton(p.id, x.img, "(max-width:760px) 100vw, (max-width:1000px) 48vw, 35vw"))));

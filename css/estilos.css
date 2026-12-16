@@ -233,18 +233,6 @@ dialog{border:0;padding:0;max-width:none;max-height:none;color:inherit}
 .par{display:grid;grid-template-columns:8fr 4fr}.par .flyers{align-content:start}
 .medison{grid-template-columns:1fr 1fr}.medison .flyers-texto{grid-column:1/-1;margin-bottom:20px}.elite{grid-template-columns:1fr}.elite .flyers-texto{margin-bottom:20px}
 
-/* Fotografía */
-.fotografia{background:var(--blanco)}
-.sala{background:var(--fondo,var(--blanco));color:var(--tinta,var(--negro));display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(30px,5vw,90px) var(--g);padding:var(--aire) var(--m);align-items:center}
-#verano{padding-top:0}
-.sala>*{grid-column:1/-1}
-.sala .izq{grid-column:1/9}.sala .der{grid-column:4/13}.sala .der.chica{grid-column:9/13}.sala .izq+.der.chica{align-self:end}
-.sala .lleno{margin:0 calc(var(--m)*-1)}
-.sala-texto{max-width:none!important}.sala-texto p{max-width:34em}.sala h3{font-size:clamp(54px,9vw,170px)}
-.peruanos .gran-titulo{margin-bottom:clamp(0px,1vw,20px)}
-.peru-g{grid-column:1/7!important}.peru-texto{grid-column:7/13!important;align-self:end;padding-left:2vw}.peru-texto h3{font-size:clamp(50px,6.4vw,120px)}
-.piel .izq,.piel .der{align-self:end}
-
 /* Lo que hago */
 .hago{padding:var(--aire) var(--m);background:var(--marfil)}
 .competencias{margin-top:clamp(40px,5vw,90px)}
@@ -337,7 +325,7 @@ dialog{border:0;padding:0;max-width:none;max-height:none;color:inherit}
   .folleto button:nth-child(n){flex:0 0 72vw;transform:none;translate:none;filter:none;scroll-snap-align:start}
   .central{grid-template-columns:1fr}.central h3{grid-row:auto;margin-bottom:.3em}
   .elite{grid-template-columns:1fr}
-  .sala .izq,.sala .der,.sala .ancho,.peru-g,.peru-texto{grid-column:1/-1!important;padding:0}.sala .der.chica{grid-column:4/13!important}.sala{gap:24px 0}
+  
   .competencias>div{grid-template-columns:minmax(0,1fr);gap:8px}.competencias dt{font-size:13vw}
   .eje{--ph:min(36svh,38vw);top:50%}.molino{min-height:44svh;perspective:1500px}
   .destacados h2{font-size:15vw}
