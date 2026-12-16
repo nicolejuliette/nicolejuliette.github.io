@@ -15,6 +15,13 @@ window.PROYECTOS = [
     piezas: [
       { video: "gemelas", alt: "Video de Gemelas Baquíjano" },
       { img: "gemelas-duo", alt: "Las gemelas sentadas en un salón antiguo, una de blanco y otra de negro" },
+      { img: "gemelas-flyer", alt: "Flyer de Gemelas Baquíjano con fotos de la sesión" },
+      { img: "gemelas-marca-blanca", alt: "Marca en relieve en la espalda de la gemela de blanco" },
+      { img: "gemelas-marca-negra", alt: "Gemela de negro con la marca en el hombro y un dedo sobre los labios" },
+      { img: "gemelas-retrato-blanco", alt: "Retrato de la gemela de blanco sentada en un sillón dorado" },
+      { img: "gemelas-retrato-negro", alt: "Retrato de la gemela de negro con velo y rizos" },
+      { img: "gemelas-rezo", alt: "Gemela de blanco reza frente a un altar de velas" },
+      { img: "gemelas-espalda", alt: "Gemela de blanco de espaldas, con corsé y la marca a la vista" },
     ]
   },
   {
