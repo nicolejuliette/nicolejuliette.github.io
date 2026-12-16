@@ -42,21 +42,9 @@
   W.$$("[data-texto]").forEach(e => e.textContent = leer(e.dataset.texto));
   W.$$("[data-img]").forEach(e => e.append(W.img(e.dataset.img, e.dataset.alt, e.dataset.sizes)));
 
-  /* Tabs accesibles: flechas para moverse */
-  W.tabs = (cont, items, alElegir) => {
-    const bs = items.map((t, i) => W.el("button", { type: "button", role: "tab", onclick: () => elegir(i) }, t));
-    const elegir = (i, foco) => { bs.forEach((b, j) => { b.setAttribute("aria-selected", i === j); b.tabIndex = i === j ? 0 : -1; }); if (foco) bs[i].focus(); alElegir(i); };
-    cont.append(...bs);
-    cont.addEventListener("keydown", e => {
-      const d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key]; if (!d) return;
-      e.preventDefault(); elegir((bs.indexOf(document.activeElement) + d + bs.length) % bs.length, true);
-    });
-    elegir(0);
-  };
-
   /* Color de la cabecera según la sección que tiene debajo */
-  const cab = W.$("#cabecera"), tonos = W.$$("[data-tono]");
-  const tono = () => { const y = 34; const s = tonos.filter(s => { const b = s.getBoundingClientRect(); return b.top <= y && b.bottom > y; }).pop(); if (s) cab.dataset.tono = s.dataset.tono; };
+  const cab = W.$("#cabecera"), tonos = () => W.$$("[data-tono]:not(#cabecera)");
+  const tono = () => { const y = 34; const s = tonos().filter(s => { const b = s.getBoundingClientRect(); return b.top <= y && b.bottom > y; }).pop(); if (s) cab.dataset.tono = s.dataset.tono; };
   let yAntes = 0;
   addEventListener("scroll", () => {
     tono(); const y = scrollY;

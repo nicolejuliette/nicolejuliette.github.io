@@ -6,7 +6,7 @@
     const m = MEDIOS.img[p.portada], d = el("div", { class: "panel", style: `--r:${m.w / m.h}` }, el("div", { class: "cara" }, img(p.portada, "", "(max-width:760px) 60vw, 36vw")), el("div", { class: "cara atras" }, img(p.portada, "", "(max-width:760px) 60vw, 36vw")));
     d.dataset.i = i; eje.append(d); return d;
   });
-  const botones = ps.map((p, i) => { const b = el("button", { type: "button", onclick: () => W.abrir(p.id), onpointerenter: e => { if (e.pointerType === "mouse") buscar(i); }, onfocus: () => buscar(i) }, p.nombre); lista.append(el("li", {}, b)); return b; });
+  const botones = ps.map((p, i) => { const b = el("button", { type: "button", onclick: () => W.ir(p.id), onpointerenter: e => { if (e.pointerType === "mouse") buscar(i); }, onfocus: () => buscar(i) }, p.nombre); lista.append(el("li", {}, b)); return b; });
 
   let g = 20, v = 0, meta = null, arrastre = null, movido = 0, frente = -1, libre = 0;
   const paso = 360 / N, norm = x => ((x + 180) % 360 + 360) % 360 - 180;
@@ -29,5 +29,5 @@
   addEventListener("pointermove", e => { if (arrastre === null) return; const d = e.clientX - arrastre; arrastre = e.clientX; movido += Math.abs(d); g += d * .32; v = d * .32 / 16; });
   const soltar = () => { arrastre = null; molino.classList.remove("agarrado"); };
   addEventListener("pointerup", soltar); addEventListener("pointercancel", soltar);
-  molino.addEventListener("click", e => { const p = e.target.closest(".panel"); if (p && movido < 8) W.abrir(ps[+p.dataset.i].id); });
+  molino.addEventListener("click", e => { const p = e.target.closest(".panel"); if (p && movido < 8) W.ir(ps[+p.dataset.i].id); });
 })();

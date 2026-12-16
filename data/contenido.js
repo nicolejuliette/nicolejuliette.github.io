@@ -6,8 +6,6 @@ window.CONTENIDO = {
     correo: { texto: "nicole.juliettee@gmail.com", url: "mailto:nicole.juliettee@gmail.com" },
     instagram: { texto: "@nicole.juliettee", url: "https://www.instagram.com/nicole.juliettee/" },
     linkedin: { texto: "Nicole Juliette Ramírez", url: "https://www.linkedin.com/in/nicole-juliette-ramirez-7b71a440b" }
-    // Para sumar tu CV: copia el PDF en assets/ y quita las dos barras de la línea siguiente.
-    // , cv: { texto: "Descargar CV", url: "assets/cv-nicole-ramirez.pdf" }
   },
   hero: { inicio: "Diseño gráfico, fotografía y edición de video para marcas que quieren verse" },
   presentacion: {
@@ -18,9 +16,15 @@ window.CONTENIDO = {
     ]
   },
   hago: {
-    competencias: ["Dirección de arte", "diseño gráfico", "diseño editorial", "branding", "contenido digital", "fotografía y retoque",
-      "producción y edición audiovisual", "conceptualización publicitaria", "redes sociales", "motion design", "composición digital", "packaging", "IA aplicada a procesos creativos"],
-    programas: "Photoshop, Illustrator, Lightroom, InDesign, Figma, Premiere Pro, CapCut y Canva"
+    competencias: [
+      ["Dirijo", ["Dirección de arte", "Conceptualización publicitaria"]],
+      ["Diseño", ["Diseño gráfico", "Diseño editorial", "Branding", "Packaging", "Composición digital"]],
+      ["Fotografío", ["Fotografía", "Retoque fotográfico"]],
+      ["Produzco", ["Producción audiovisual", "Edición de video", "Motion design"]],
+      ["Publico", ["Creación de contenido digital", "Redes sociales", "Inteligencia artificial aplicada a procesos creativos"]]
+    ],
+    programas: ["Photoshop", "Illustrator", "Lightroom", "InDesign", "Figma", "Premiere Pro", "CapCut", "Canva"]
   },
-  cierre: "Cuéntame qué marca, idea o proyecto tienes en mente."
+  // La última palabra aparece manuscrita
+  cierre: ["Cuéntame qué marca, idea o proyecto tienes en", "mente"]
 };
