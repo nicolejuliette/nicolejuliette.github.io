@@ -27,7 +27,7 @@
   MARCAS.forEach(m => $("#marcas").append(
     el("article", { class: `marca-v v-${m.id} de-${m.videos.length}`, "data-tono": parseInt(m.fondo.slice(1, 3), 16) > 120 ? "claro" : "oscuro", style: `--fondo:${m.fondo};--tinta:${m.tinta}` },
       el("h3", {}, m.nombre),
-      el("div", { class: "marca-videos" }, ...m.videos.map(([id, t]) => el("figure", {}, W.video(id, `${t}, ${m.nombre}`, "(max-width:760px) 78vw, (max-width:1000px) 48vw, 30vw"), el("figcaption", {}, t)))))));
+      W.baraja(m))));
 
   /* Series y flyers: primero el texto, después las piezas */
   $$("[data-sala]").forEach(c => { const p = proyecto(c.dataset.sala), t = el("div", { class: "sala-texto" }); ficha(t, p); c.style.cssText = `--fondo:${p.fondo};--tinta:${p.tinta}`; if (t.children.length) c.prepend(t); });

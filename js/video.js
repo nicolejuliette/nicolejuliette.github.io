@@ -17,12 +17,12 @@
       const play = el("button", { type: "button", onclick: alternar }, "Pausa");
       const son = el("button", { type: "button", onclick: () => { v.muted = !v.muted; } }, "Silenciar");
       const barra = el("input", { type: "range", min: 0, max: 1000, value: 0, "aria-label": "Avance del video", oninput: () => { if (v.duration) v.currentTime = barra.value / 1000 * v.duration; } });
-      const full = el("button", { type: "button", onclick: () => { if (document.fullscreenElement) document.exitFullscreen(); else if (v.requestFullscreen) v.requestFullscreen(); else if (v.webkitEnterFullscreen) v.webkitEnterFullscreen(); } }, "Pantalla completa");
+      const full = el("button", { type: "button", onclick: () => { if (document.fullscreenElement) document.exitFullscreen(); else if (v.requestFullscreen) v.requestFullscreen(); else if (v.webkitEnterFullscreen) v.webkitEnterFullscreen(); } }, "Ampliar");
       const mandos = el("div", { class: "rep-mandos" }, barra, play, son, full);
       v.addEventListener("click", alternar);
       v.addEventListener("play", () => { pausar(v); actual = v; play.textContent = "Pausa"; caja.classList.add("suena"); });
-      v.addEventListener("pause", () => { play.textContent = "Reproducir"; caja.classList.remove("suena"); });
-      v.addEventListener("volumechange", () => { son.textContent = v.muted ? "Activar sonido" : "Silenciar"; });
+      v.addEventListener("pause", () => { play.textContent = "Ver"; caja.classList.remove("suena"); });
+      v.addEventListener("volumechange", () => { son.textContent = v.muted ? "Sonido" : "Silenciar"; });
       v.addEventListener("timeupdate", () => { barra.value = v.currentTime / v.duration * 1000 || 0; });
       v.addEventListener("error", () => { caja.replaceChildren(el("p", { class: "rep-error" }, "No se pudo cargar el video. Recarga la página para intentarlo otra vez.")); });
       caja.replaceChildren(v, mandos);

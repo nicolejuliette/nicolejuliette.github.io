@@ -10,7 +10,10 @@ window.TEMA = {
     grafito: "#312F28"     // fondo original de tus propuestas de nombre
   },
   tipografias: {
-    sans: '"Inter Tight", "Helvetica Neue", Arial, sans-serif',
+    // Inter: la letra y el interlineado de "Ejemplos de subtitulos.pdf"
+    sans: 'Inter, "Helvetica Neue", Arial, sans-serif',
+    // Inter Tight: solo "portafolio creativo", la portada y la frase final
+    portafolio: '"Inter Tight", "Helvetica Neue", Arial, sans-serif',
     serif: '"Noto Serif Display", "Times New Roman", serif',
     manuscrita: '"Beth Ellen", cursive',      // "distintas"
     caligrafica: '"Pinyon Script", cursive'   // "con intención", "al post"
