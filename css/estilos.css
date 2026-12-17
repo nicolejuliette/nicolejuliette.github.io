@@ -187,7 +187,7 @@ dialog{border:0;padding:0;max-width:none;max-height:none;color:inherit}
 /* Diseño gráfico */
 .musa{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(18px,2.4vw,40px);padding:var(--aire) var(--m);align-items:start}
 .musa .gran-titulo{grid-column:1/-1;margin-bottom:clamp(20px,4vw,70px)}
-.musa-a{grid-column:1/8;grid-row:2}.musa-b{grid-column:8/13;grid-row:2;margin-top:10vw}.musa-c{grid-column:2/6}.musa-texto{grid-column:7/13;align-self:end}
+.musa-a{grid-column:1/8;grid-row:1}.musa-b{grid-column:8/13;grid-row:1;margin-top:10vw}.musa-c{grid-column:2/6}.musa-texto{grid-column:7/13;align-self:end}
 .musa-texto h3{color:#5E0D12}
 .gemelas{background:#120D08;color:#F3E6CF}
 .gem-cuerpo{display:grid;gap:var(--g);padding:clamp(50px,6vw,110px) var(--m) var(--aire)}
@@ -231,6 +231,7 @@ dialog{border:0;padding:0;max-width:none;max-height:none;color:inherit}
 .avicena .flyers-texto{order:3;align-self:center;padding-left:1.5vw}.avicena .pieza:nth-of-type(n+4){order:4}
 .avicena h3{font-size:clamp(40px,4.7vw,84px)}
 .par{display:grid;grid-template-columns:8fr 4fr}.par .flyers{align-content:start}
+.orto .gran-titulo{grid-column:1/-1;margin-bottom:clamp(20px,4vw,70px)}
 .orto .flyers-texto{grid-column:1/-1;max-width:34em;margin-bottom:clamp(10px,1.5vw,30px)}
 .conduce-f{grid-template-columns:4fr repeat(3,minmax(0,3fr))}.conduce-f .flyers-texto{align-self:end}
 .medison{grid-template-columns:1fr 1fr}.medison .flyers-texto{grid-column:1/-1;margin-bottom:20px}.elite{grid-template-columns:1fr}.elite .flyers-texto{margin-bottom:20px}

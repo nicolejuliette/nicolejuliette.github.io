@@ -25,18 +25,6 @@ window.PROYECTOS = [
     ]
   },
   {
-    id: "no-corras-contra-ti", nombre: "No corras contra ti", disciplina: "diseno", tipo: "Académico", anio: null,
-    bajada: "Muévete por ti, no por culpa.",
-    concepto: "Campaña conceptual sobre la bulimia y los trastornos de la conducta alimentaria. Correr puede ser cuidado o castigo: la pista del afiche une un inodoro y una mesa servida en un mismo circuito sin salida, y el spot acompaña a quien decide dejar de correr por culpa.",
-    participacion: "Dirección, dirección de arte, grabación, edición y colorización",
-    aviso: "Ejercicio universitario. No es una colaboración oficial con Adidas ni fue encargado por la marca.",
-    fondo: "#7C2F1D", tinta: "#FBEFE4", portada: "nocorras-print",
-    piezas: [
-      { video: "nocorras", alt: "Spot de la campaña académica No corras contra ti" },
-      { img: "nocorras-print", alt: "Afiche: una pista de atletismo ovalada une un inodoro y una mesa servida mientras una mujer corre" }
-    ]
-  },
-  {
     id: "la-arena-maldita", nombre: "La arena maldita", disciplina: "diseno", tipo: "Académico", anio: null,
     bajada: "Landing page de una película creada por mí.",
     concepto: "Proyecto personal no oficial para el curso de Técnicas de diseño. La landing recorre portada, sinopsis, personajes y tráiler, con el rojo como única alarma sobre una playa de noche.",
@@ -213,4 +201,4 @@ window.MARCAS = [
 ];
 
 /* PROYECTOS DESTACADOS: paneles que giran. Entre 5 y 8, por id. */
-window.DESTACADOS = ["gemelas-baquijano", "mala-musa", "no-corras-contra-ti", "tease", "dirty-brand", "incurable", "vanna-y-vida", "peruanos-que-sostienen"];
+window.DESTACADOS = ["gemelas-baquijano", "mala-musa", "tease", "dirty-brand", "incurable", "vanna-y-vida", "peruanos-que-sostienen"];

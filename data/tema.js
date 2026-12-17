@@ -32,5 +32,5 @@ window.TEMA = {
   vueltas: { espiral: 70, destacados: 46 },
   // Piezas que bajan en espiral al inicio (ids de herramientas/medios.json)
   espiral: ["malamusa-florida", "gemelas-cassandra", "tease-lima", "peru-globos", "incurable", "dirty-foto-agachadas",
-            "spa-exosomas", "iquitos-1", "gemelas-catalina", "nocorras-print", "flash-1", "vanna-tip-0", "dirty-coleccion", "cpd-almuerzo"]
+            "spa-exosomas", "iquitos-1", "gemelas-catalina", "flash-1", "vanna-tip-0", "dirty-coleccion", "cpd-almuerzo"]
 };
