@@ -169,8 +169,8 @@ window.PROYECTOS = [
     id: "medison", nombre: "Medison Salud", corto: "Medison", disciplina: "diseno", social: true, tipo: "Comercial", anio: null,
     concepto: "Precio, qué incluye y a quién escribirle. Información médica sin ruido.",
     participacion: "Diseño gráfico",
-    fondo: "#CFE6F2", tinta: "#0C2C5A", portada: "medison-padres",
-    piezas: [{ img: "medison-abdominal", alt: "Flyer Ecografía abdominal" }, { img: "medison-padres", alt: "Flyer Chequea a mamá y papá" }]
+    fondo: "#CFE6F2", tinta: "#0C2C5A", portada: "medison-padres-2",
+    piezas: [{ img: "medison-abdominal-2", alt: "Flyer Ecografía abdominal completa 10 en 1" }, { img: "medison-padres-2", alt: "Flyer Chequea a mamá y papá, pack familiar" }]
   },
   {
     id: "todo-ortodoncia", nombre: "Todo Ortodoncia", corto: "Todo Ortodoncia", disciplina: "diseno", social: true, tipo: "Comercial", anio: null,
