@@ -172,6 +172,20 @@ window.PROYECTOS = [
     fondo: "#CFE6F2", tinta: "#0C2C5A", portada: "medison-padres",
     piezas: [{ img: "medison-abdominal", alt: "Flyer Ecografía abdominal" }, { img: "medison-padres", alt: "Flyer Chequea a mamá y papá" }]
   },
+  {
+    id: "todo-ortodoncia", nombre: "Todo Ortodoncia", corto: "Todo Ortodoncia", disciplina: "diseno", social: true, tipo: "Comercial", anio: null,
+    concepto: "Piezas para redes de una clínica dental en Miraflores: verde menta, una palabra manuscrita en cada titular y el WhatsApp siempre a la vista.",
+    participacion: "Diseño gráfico",
+    fondo: "#E2EBDF", tinta: "#1D4528", portada: "orto-1",
+    piezas: [{ img: "orto-1", alt: "Flyer Tu primer propósito de 2027: ortodoncia" }, { img: "orto-2", alt: "Flyer La ortodoncia no es solo para adolescentes" }, { img: "orto-3", alt: "Flyer Implante o prótesis, te ayudamos a elegir" }, { img: "orto-4", alt: "Flyer Varias piezas, una sola solución: prótesis dental" }, { img: "orto-5", alt: "Flyer Tu implante dental, con más de 40 años de experiencia detrás" }, { img: "orto-6", alt: "Flyer Esta gratificación, invierte en tu sonrisa" }]
+  },
+  {
+    id: "conduce-seguro-vip", nombre: "Conduce Seguro VIP", corto: "Conduce Seguro VIP", disciplina: "diseno", social: true, tipo: "Comercial", anio: null,
+    concepto: "Campaña de Navidad y Año Nuevo para redes: negro, dorado y el auto de la escuela como protagonista.",
+    participacion: "Diseño gráfico",
+    fondo: "#0F0E0C", tinta: "#FFC91F", portada: "conduce-regala",
+    piezas: [{ img: "conduce-regala", alt: "Flyer Regala clases de manejo esta Navidad" }, { img: "conduce-primera", alt: "Flyer Nuestro regalo de Navidad: tu primera clase" }, { img: "conduce-2027", alt: "Flyer Empieza el 2027 al volante" }]
+  },
 
   /* ---------- Solo para el panel de Proyectos destacados; ya no tiene sección ---------- */
   {

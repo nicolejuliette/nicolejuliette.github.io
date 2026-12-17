@@ -231,6 +231,8 @@ dialog{border:0;padding:0;max-width:none;max-height:none;color:inherit}
 .avicena .flyers-texto{order:3;align-self:center;padding-left:1.5vw}.avicena .pieza:nth-of-type(n+4){order:4}
 .avicena h3{font-size:clamp(40px,4.7vw,84px)}
 .par{display:grid;grid-template-columns:8fr 4fr}.par .flyers{align-content:start}
+.orto .flyers-texto{grid-column:1/-1;max-width:34em;margin-bottom:clamp(10px,1.5vw,30px)}
+.conduce-f{grid-template-columns:4fr repeat(3,minmax(0,3fr))}.conduce-f .flyers-texto{align-self:end}
 .medison{grid-template-columns:1fr 1fr}.medison .flyers-texto{grid-column:1/-1;margin-bottom:20px}.elite{grid-template-columns:1fr}.elite .flyers-texto{margin-bottom:20px}
 
 /* Lo que hago */
@@ -294,7 +296,7 @@ dialog{border:0;padding:0;max-width:none;max-height:none;color:inherit}
   .dirty-texto{grid-column:1/-1;position:static}.dirty-a{grid-column:1/8}.dirty-b{grid-column:8/13;align-self:end}.dirty-c{grid-column:1/-1}
   .arena{grid-template-columns:minmax(0,1fr)}.arena-texto{position:static}.arena-img{justify-self:stretch}
   .flyers{grid-template-columns:1fr 1fr}.flyers .flyers-texto{order:0;grid-column:1/-1;grid-row:auto;padding-left:0}.flyers .pieza{order:1!important}
-  .central{grid-template-columns:repeat(3,1fr)}.central .flyers-texto{padding-left:var(--m)}.siglo .pieza:last-child,.avicena .pieza:last-child{grid-column:1/-1;width:calc(50% - var(--g)/2);justify-self:center}
+  .central{grid-template-columns:repeat(3,1fr)}.central .flyers-texto{padding-left:var(--m)}.siglo .pieza:last-child,.avicena .pieza:last-child,.conduce-f .pieza:last-child{grid-column:1/-1;width:calc(50% - var(--g)/2);justify-self:center}
   .par{grid-template-columns:1fr}.elite{grid-template-columns:1fr 1fr}.elite .flyers-texto{grid-column:auto}
 }
 @media(max-width:760px){
